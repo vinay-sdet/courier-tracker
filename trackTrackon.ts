@@ -122,4 +122,4 @@ async function trackTrackon(awbNumber: string): Promise<TrackingEvent[]> {
     }
 }
 
-trackTrackon('100479324533');
+trackTrackon('');
